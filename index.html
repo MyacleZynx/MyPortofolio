@@ -57,7 +57,6 @@
     .metro-btn-primary {
       background: linear-gradient(135deg, var(--metro-seed), #4f86f7);
     }
-    /* Custom range slider */
     input[type="range"].metro-slider {
       -webkit-appearance: none;
       appearance: none;
@@ -86,7 +85,6 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
       border: 2px solid var(--metro-seed);
     }
-    /* Equalizer bar animation */
     @keyframes eqBounce {
       0%, 100% { transform: scaleY(0.28); }
       50% { transform: scaleY(1); }
@@ -99,7 +97,6 @@
       animation-play-state: paused;
       transform: scaleY(0.22);
     }
-    /* Soft artwork pulse */
     @keyframes artFloat {
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.018); }
@@ -107,7 +104,6 @@
     .art-playing {
       animation: artFloat 4.5s ease-in-out infinite;
     }
-    /* Scrollbar styling inside modal */
     .metro-scroll::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -133,10 +129,8 @@
 
 <body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 font-sans transition-colors duration-300 pb-36 relative">
 
-  <!-- CANVAS UNTUK HUJAN CODING (MATRIX) -->
   <canvas id="matrix-canvas" class="fixed inset-0 w-full h-full z-10 pointer-events-none opacity-0 transition-opacity duration-1000"></canvas>
 
-  <!-- Header / Navbar -->
   <header class="amoled-surface bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm sticky top-0 z-40 border-b border-gray-200 dark:border-gray-800 transition-colors">
     <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
       <h1 class="text-2xl font-extrabold tracking-tight text-primary dark:text-white relative z-20 flex items-center gap-2">
@@ -148,7 +142,6 @@
       </h1>
 
       <div class="flex items-center gap-2.5 sm:gap-4">
-        <!-- Desktop Menu -->
         <ul class="hidden md:flex space-x-7 font-medium">
           <li><a href="#about" class="hover:text-skillBar transition-colors relative z-20">About</a></li>
           <li><a href="#skills" class="hover:text-skillBar transition-colors relative z-20">Skills</a></li>
@@ -156,7 +149,6 @@
           <li><a href="#contact" class="hover:text-skillBar transition-colors relative z-20">Contact</a></li>
         </ul>
 
-        <!-- Open Player Button -->
         <button id="nav-player-btn" type="button" class="relative z-20 inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gray-900 text-white dark:bg-white dark:text-gray-900 hover:opacity-90 transition shadow-sm">
           <span id="nav-eq" class="eq-paused flex items-end gap-[2px] h-3">
             <span class="eq-bar w-[2.5px] h-full rounded-full bg-skillBar" style="animation-delay:0s"></span>
@@ -166,14 +158,12 @@
           <span class="hidden sm:inline">Music</span>
         </button>
 
-        <!-- Theme Toggle (Light / Dark / AMOLED) -->
         <button id="theme-toggle" type="button" title="Ganti tema: Terang / Gelap / AMOLED" class="p-2 bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 rounded-full hover:bg-gray-300 dark:hover:bg-gray-700 transition relative z-20">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
           </svg>
         </button>
 
-        <!-- Mobile Menu Toggle -->
         <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-gray-800 dark:text-gray-200 focus:outline-none relative z-20">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -182,7 +172,6 @@
       </div>
     </nav>
 
-    <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden amoled-surface bg-white dark:bg-gray-900 shadow-md border-t border-gray-200 dark:border-gray-800 absolute w-full z-40">
       <ul class="px-4 py-4 space-y-4 font-medium text-center">
         <li><a href="#about" class="block hover:text-skillBar transition-colors mobile-link">About</a></li>
@@ -193,16 +182,13 @@
     </div>
   </header>
 
-  <!-- Hero Section dengan Cover Photo -->
   <section class="bg-gradient-to-b from-gray-200 to-gray-50 dark:from-gray-900 dark:to-gray-950 pb-24 transition-colors relative z-20">
-    <!-- Cover Photo Container -->
     <div class="w-full h-48 md:h-72 lg:h-80 relative shadow-sm border-b border-gray-200 dark:border-gray-800">
       <img src="https://i.ibb.co/j9QydcnS/image.jpg" class="w-full h-full object-cover" alt="Cover Photo">
       <div class="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent"></div>
     </div>
 
     <div class="container mx-auto px-4 text-center relative">
-      <!-- Profile Picture Container -->
       <div class="relative inline-block -mt-20 md:-mt-28 mb-6">
         <img src="https://raw.githubusercontent.com/Myglce/This-is-the-storage/refs/heads/main/Sancho/2025130809.jpg"
              class="w-36 h-36 md:w-44 md:h-44 object-cover rounded-full mx-auto border-4 border-white dark:border-gray-900 shadow-xl relative z-10" alt="Profile Picture">
@@ -227,7 +213,6 @@
     </div>
   </section>
 
-  <!-- About Section -->
   <section id="about" class="py-20 relative z-20">
     <div class="container mx-auto px-4">
       <div class="max-w-3xl mx-auto text-center">
@@ -242,7 +227,6 @@
     </div>
   </section>
 
-  <!-- Skills Section -->
   <section id="skills" class="amoled-surface py-20 bg-white/90 dark:bg-gray-900/90 transition-colors border-y border-gray-200 dark:border-gray-800 relative z-20">
     <div class="container mx-auto px-4">
       <h3 class="text-3xl font-bold text-center mb-12">Skills Set</h3>
@@ -290,7 +274,6 @@
     </div>
   </section>
 
-  <!-- School History Section -->
   <section id="projects" class="py-20 relative z-20">
     <div class="container mx-auto px-4">
       <h3 class="text-3xl font-bold text-center mb-12">School History</h3>
@@ -322,7 +305,6 @@
     </div>
   </section>
 
-  <!-- Contact Section -->
   <section id="contact" class="py-20 bg-gray-900/95 text-white transition-colors relative z-20 border-t border-gray-800">
     <div class="container mx-auto px-4 text-center">
       <h3 class="text-3xl font-bold mb-4">Let's Connect</h3>
@@ -345,7 +327,6 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="py-8 bg-gray-50/90 dark:bg-gray-950/90 text-center text-sm text-gray-500 border-t border-gray-200 dark:border-gray-800 transition-colors relative z-20">
     <p>&copy; 2025 Myacle. Deserve to be enjoyed.</p>
     <p class="mt-1 text-xs text-gray-400">
@@ -353,9 +334,7 @@
     </p>
   </footer>
 
-  <!-- METROLIST-INSPIRED FLOATING MINI PLAYER WIDGET -->
   <div class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:w-[360px] z-40 transition-all duration-300">
-    <!-- JAM DIGITAL WITA -->
     <div id="clock-wita" class="absolute -top-11 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-xl px-4 py-1.5 rounded-full shadow-md border border-gray-200 dark:border-gray-700 text-[11px] font-mono font-bold text-gray-800 dark:text-gray-200 flex items-center gap-2">
       <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
       <span id="clock-text">00:00:00 WITA</span>
@@ -363,13 +342,11 @@
 
     <div class="amoled-surface relative overflow-hidden p-3.5 bg-white/95 dark:bg-gray-900/95 backdrop-blur-xl text-gray-900 dark:text-white rounded-[24px] metro-glow border border-gray-200/80 dark:border-white/10">
       <div class="metro-tint absolute inset-0 pointer-events-none"></div>
-      <!-- Thin top progress strip -->
       <div class="absolute top-0 left-0 right-0 h-[3px] bg-gray-200/60 dark:bg-white/10">
         <div id="mini-progress-fill" class="h-full metro-btn-primary transition-[width] duration-150" style="width: 0%;"></div>
       </div>
 
       <div class="relative flex items-center gap-3.5">
-        <!-- Cover Thumbnail (click to expand) -->
         <button id="expand-player-btn" type="button" class="relative flex-shrink-0 group focus:outline-none" title="Buka Player Penuh">
           <img id="mini-cover" src="https://raw.githubusercontent.com/Myglce/This-is-the-storage/main/Sancho/2026030003.jpg" class="w-12 h-12 rounded-2xl shadow-md object-cover transition-transform group-hover:scale-105" alt="Song Cover">
           <span class="absolute inset-0 rounded-2xl bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
@@ -377,14 +354,12 @@
           </span>
         </button>
 
-        <!-- Title & Artist -->
         <button id="mini-info-btn" type="button" class="flex-1 min-w-0 text-left focus:outline-none" title="Buka Player Penuh">
           <h4 id="mini-title" class="text-sm font-bold truncate">Culik aku dong tante</h4>
           <p id="mini-artist" class="text-xs text-gray-500 dark:text-gray-400 truncate">Mala Agatha</p>
           <div id="mini-time" class="text-[10px] text-gray-400 font-mono mt-0.5">0:00 / 0:00</div>
         </button>
 
-        <!-- Controls -->
         <div class="flex items-center gap-1 flex-shrink-0">
           <button id="mini-prev-btn" type="button" class="p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition" title="Sebelumnya">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
@@ -401,14 +376,11 @@
     </div>
   </div>
 
-  <!-- FULL-SCREEN METROLIST-INSPIRED MUSIC PLAYER OVERLAY -->
   <div id="player-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-0 sm:p-4 md:p-6 bg-black/75 backdrop-blur-xl transition-opacity">
     <div id="player-shell" class="relative w-full h-full sm:h-auto sm:max-h-[92vh] sm:max-w-4xl bg-[#0f1117] text-white sm:rounded-[32px] overflow-hidden shadow-2xl border border-white/10 flex flex-col">
-      <!-- Ambient Artwork Backdrop -->
       <div id="modal-backdrop" class="absolute inset-0 bg-cover bg-center scale-125 blur-3xl opacity-35 pointer-events-none transition-all duration-700" style="background-image:url('https://raw.githubusercontent.com/Myglce/This-is-the-storage/main/Sancho/2026030003.jpg')"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-[#0f1117]/80 to-[#0f1117]/95 pointer-events-none"></div>
 
-      <!-- Top Bar -->
       <div class="relative z-10 flex items-center justify-between px-5 pt-4 pb-3 border-b border-white/10">
         <button id="close-player-btn" type="button" class="p-2 rounded-full bg-white/10 hover:bg-white/20 transition" title="Tutup">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
@@ -426,7 +398,6 @@
         </div>
       </div>
 
-      <!-- Segmented Tabs -->
       <div class="relative z-10 flex items-center justify-center gap-1.5 px-4 py-3">
         <button data-tab="player" class="tab-btn metro-pill-active px-4 py-1.5 rounded-full text-xs font-semibold border border-transparent transition">Player</button>
         <button data-tab="queue" class="tab-btn px-4 py-1.5 rounded-full text-xs font-semibold text-white/65 hover:text-white border border-transparent transition">Queue (<span id="queue-count">1</span>)</button>
@@ -434,16 +405,12 @@
         <button data-tab="metrolist" class="tab-btn px-4 py-1.5 rounded-full text-xs font-semibold text-white/65 hover:text-white border border-transparent transition">Metrolist</button>
       </div>
 
-      <!-- Tab Content Area -->
       <div class="relative z-10 flex-1 overflow-y-auto metro-scroll px-5 pb-6">
 
-        <!-- TAB 1: PLAYER -->
         <div id="tab-player" class="tab-panel flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10 py-3">
-          <!-- Artwork -->
           <div class="w-full max-w-[270px] sm:max-w-[300px] aspect-square relative flex-shrink-0">
             <img id="full-cover" src="https://raw.githubusercontent.com/Myglce/This-is-the-storage/main/Sancho/2026030003.jpg" alt="Album Cover"
                  class="w-full h-full object-cover rounded-[28px] shadow-2xl border border-white/15 transition-transform duration-500">
-            <!-- Mini Visualizer Overlay -->
             <div id="full-eq" class="eq-paused absolute bottom-3 left-3 flex items-end gap-1 h-6 px-2.5 py-1.5 rounded-full bg-black/55 backdrop-blur-md border border-white/10">
               <span class="eq-bar w-1 h-full rounded-full bg-white" style="animation-delay:0.0s"></span>
               <span class="eq-bar w-1 h-full rounded-full bg-skillBar" style="animation-delay:0.15s"></span>
@@ -453,7 +420,6 @@
             </div>
           </div>
 
-          <!-- Track Info & Controls -->
           <div class="w-full max-w-md flex flex-col gap-5">
             <div class="flex items-start justify-between gap-3">
               <div class="min-w-0">
@@ -465,7 +431,6 @@
               </button>
             </div>
 
-            <!-- Progress Slider -->
             <div>
               <div class="relative w-full h-5 flex items-center">
                 <div class="absolute inset-x-0 h-1.5 rounded-full bg-white/20 overflow-hidden">
@@ -479,7 +444,6 @@
               </div>
             </div>
 
-            <!-- Main Transport Controls -->
             <div class="flex items-center justify-between px-2">
               <button id="shuffle-btn" type="button" class="p-2.5 rounded-full text-white/55 hover:text-white hover:bg-white/10 transition" title="Shuffle">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
@@ -504,7 +468,6 @@
               </button>
             </div>
 
-            <!-- Volume & Speed -->
             <div class="flex items-center justify-between gap-4 bg-white/5 rounded-2xl px-4 py-3 border border-white/10">
               <div class="flex items-center gap-2.5 flex-1">
                 <button id="mute-btn" type="button" class="text-white/75 hover:text-white transition" title="Mute (M)">
@@ -525,7 +488,6 @@
           </div>
         </div>
 
-        <!-- TAB 2: QUEUE / PLAYLIST -->
         <div id="tab-queue" class="tab-panel hidden space-y-4">
           <div class="flex flex-col sm:flex-row gap-2">
             <input id="queue-search" type="text" placeholder="Cari lagu di antrean..." class="flex-1 bg-white/10 border border-white/15 rounded-2xl px-4 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:border-skillBar">
@@ -539,7 +501,6 @@
             </button>
           </div>
 
-          <!-- Collapsible Add Song by URL Form -->
           <form id="add-url-form" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-4 rounded-2xl bg-white/5 border border-white/10">
             <input id="new-title" type="text" required placeholder="Judul lagu *" class="bg-white/10 border border-white/15 rounded-xl px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:border-skillBar">
             <input id="new-artist" type="text" placeholder="Artis" class="bg-white/10 border border-white/15 rounded-xl px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:border-skillBar">
@@ -551,11 +512,9 @@
             </div>
           </form>
 
-          <!-- Track List -->
           <div id="queue-list" class="space-y-2"></div>
         </div>
 
-        <!-- TAB 3: LYRICS (LrcLib API — same provider used in Metrolist) -->
         <div id="tab-lyrics" class="tab-panel hidden flex flex-col gap-4">
           <div class="flex flex-wrap items-center justify-between gap-2 bg-white/5 rounded-2xl p-3 border border-white/10">
             <div class="text-xs text-white/70">
@@ -581,7 +540,6 @@
           </div>
         </div>
 
-        <!-- TAB 4: METROLIST REMOTE API BRIDGE -->
         <div id="tab-metrolist" class="tab-panel hidden space-y-4">
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
@@ -602,13 +560,11 @@
               <button id="bridge-connect-btn" type="button" class="px-5 py-2 rounded-xl text-xs font-bold metro-btn-primary hover:opacity-90 transition">Hubungkan</button>
             </div>
 
-            <!-- Remote Search YouTube Music via Metrolist -->
             <div class="flex flex-col sm:flex-row gap-2 pt-2 border-t border-white/10">
               <input id="metro-search-input" type="text" placeholder="Cari lagu di YouTube Music (via Metrolist)..." class="flex-1 bg-white/10 border border-white/15 rounded-xl px-3.5 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:border-skillBar">
               <button id="metro-search-btn" type="button" class="px-5 py-2 rounded-xl text-xs font-bold bg-white/15 hover:bg-white/25 transition">Cari Lagu</button>
             </div>
 
-            <!-- Quick Remote Actions -->
             <div class="flex flex-wrap gap-2">
               <button data-metro-action="previous" class="metro-ctrl-btn px-3 py-1.5 rounded-full text-xs bg-white/10 hover:bg-white/20 transition">&laquo; Prev</button>
               <button data-metro-action="play" class="metro-ctrl-btn px-3 py-1.5 rounded-full text-xs bg-white/10 hover:bg-white/20 transition">Play</button>
@@ -621,7 +577,7 @@
 
           <div id="bridge-results" class="space-y-2 text-xs text-white/60">
             <p class="p-3 rounded-xl bg-black/25 border border-white/5">
-              Belum terhubung. Jalankan <code class="font-mono text-white">python3 metrolist-bridge.py --token TOKEN_ANDA</code> di komputer yang menjalankan Metrolist Desktop/Android, lalu klik <strong>Hubungkan</strong>.
+              Belum terhubung. Jalankan <code class="font-mono text-white">python3 metrolist-bridge.py --token TOKEN_ANDA</code> di perangkat yang menjalankan Metrolist, lalu klik <strong>Hubungkan</strong>.
             </p>
           </div>
         </div>
@@ -630,14 +586,10 @@
     </div>
   </div>
 
-  <!-- AUDIO ELEMENT -->
   <audio id="bg-music" preload="metadata"></audio>
 
-  <!-- SCRIPTS -->
   <script>
-    // =========================================================================
     // 1. JAM DIGITAL WITA
-    // =========================================================================
     function updateWitaClock() {
       const options = { timeZone: 'Asia/Makassar', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' };
       const formatter = new Intl.DateTimeFormat('id-ID', options);
@@ -647,9 +599,7 @@
     setInterval(updateWitaClock, 1000);
     updateWitaClock();
 
-    // =========================================================================
     // 2. EFEK HUJAN CODING (MATRIX WARNA-WARNI)
-    // =========================================================================
     const canvas = document.getElementById('matrix-canvas');
     const ctx = canvas.getContext('2d');
     let matrixInterval = null;
@@ -708,9 +658,7 @@
       syncMatrixVisual(!audio.paused);
     });
 
-    // =========================================================================
-    // 3. THEME TOGGLE (Light -> Dark -> AMOLED, inspired by Metrolist pureBlack)
-    // =========================================================================
+    // 3. THEME TOGGLE (Light -> Dark -> AMOLED)
     const mobileMenu = document.getElementById('mobile-menu');
     document.querySelectorAll('.mobile-link').forEach(link => {
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
@@ -733,9 +681,7 @@
       applyTheme(next);
     });
 
-    // =========================================================================
     // 4. METROLIST-INSPIRED MUSIC PLAYER CORE
-    // =========================================================================
     const DEFAULT_TRACKS = [
       {
         id: 'default-1',
@@ -753,7 +699,7 @@
     let likes = JSON.parse(localStorage.getItem(LIKES_KEY) || '{}');
     let currentIndex = 0;
     let isShuffle = false;
-    let repeatMode = 0; // 0 = off, 1 = all, 2 = one
+    let repeatMode = 0;
     const speeds = [0.75, 1.0, 1.25, 1.5, 2.0];
     let speedIdx = 1;
     let parsedLyrics = [];
@@ -774,7 +720,6 @@
     const audio = document.getElementById('bg-music');
     audio.volume = 0.9;
 
-    // UI References
     const miniCover = document.getElementById('mini-cover');
     const miniTitle = document.getElementById('mini-title');
     const miniArtist = document.getElementById('mini-artist');
@@ -807,9 +752,8 @@
       return `${m}:${s}`;
     }
 
-    // Dynamic seed color from cover (Metrolist CommonTheme inspiration)
     function extractSeedColor(imgUrl) {
-      const fallback = [103, 80, 164]; // #6750A4 Metrolist DefaultThemeColor
+      const fallback = [103, 80, 164];
       const applySeed = (r, g, b) => {
         document.documentElement.style.setProperty('--metro-seed', `rgb(${r}, ${g}, ${b})`);
         document.documentElement.style.setProperty('--metro-seed-rgb', `${r}, ${g}, ${b}`);
@@ -951,7 +895,6 @@
       }
     });
 
-    // Transport buttons
     document.getElementById('mini-play-btn').addEventListener('click', togglePlay);
     document.getElementById('full-play-btn').addEventListener('click', togglePlay);
     document.getElementById('mini-next-btn').addEventListener('click', () => playNext(false));
@@ -1000,7 +943,6 @@
       e.currentTarget.textContent = `${speeds[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
     });
 
-    // Keyboard shortcuts
     window.addEventListener('keydown', (e) => {
       if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
       if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
@@ -1010,9 +952,7 @@
       else if (e.key === 'Escape') closeModal();
     });
 
-    // =========================================================================
     // 5. MODAL & TABS
-    // =========================================================================
     const modal = document.getElementById('player-modal');
     function openModal(tab = 'player') {
       modal.classList.remove('hidden');
@@ -1045,14 +985,19 @@
       btn.addEventListener('click', () => switchTab(btn.dataset.tab));
     });
 
-    // =========================================================================
-    // 6. QUEUE MANAGEMENT (Search, Upload Local Files, Add Direct URL)
-    // =========================================================================
+    // 6. QUEUE MANAGEMENT
     const queueListEl = document.getElementById('queue-list');
     const queueSearch = document.getElementById('queue-search');
 
     function escapeHtml(str) {
       return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function formatArtists(artists) {
+      if (Array.isArray(artists)) {
+        return artists.map(a => (a && typeof a === 'object' ? (a.name || '') : a)).filter(Boolean).join(', ');
+      }
+      return String(artists || '');
     }
 
     function renderQueue() {
@@ -1143,9 +1088,7 @@
       loadTrack(tracks.length - 1, true);
     });
 
-    // =========================================================================
-    // 7. SYNCED LYRICS (LrcLib API — used in Metrolist)
-    // =========================================================================
+    // 7. SYNCED LYRICS (LrcLib API)
     const lyricsContainer = document.getElementById('lyrics-container');
     function resetLyricsView() {
       parsedLyrics = [];
@@ -1227,10 +1170,7 @@
       if (text) renderLyrics(parseLrc(text));
     });
 
-    // =========================================================================
     // 8. METROLIST REMOTE API BRIDGE CLIENT
-    //    Connects to metrolist-bridge.py -> Metrolist RemoteApiService (/api/v1/*)
-    // =========================================================================
     const bridgeUrlInput = document.getElementById('bridge-url');
     const bridgeStatusDot = document.getElementById('bridge-status-dot');
     const bridgeStatusText = document.getElementById('bridge-status-text');
@@ -1242,7 +1182,7 @@
     }
 
     async function callMetrolist(op, body = {}) {
-      const base = bridgeUrlInput.value.replace(/\/+$/, '');
+      const base = bridgeUrlInput.value.trim().replace(/\/+$/, '');
       const res = await fetch(`${base}/api/v1/${op}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -1265,18 +1205,20 @@
     });
 
     function renderNowPlaying(data) {
-      const song = data && data.song;
+      const song = (data && data.song) ? data.song : (data && data.title ? data : null);
       if (!song) {
         bridgeResults.innerHTML = '<p class="p-3 rounded-xl bg-black/25 border border-white/10">Terhubung ke Metrolist! Belum ada lagu yang sedang diputar di aplikasi Metrolist.</p>';
         return;
       }
+      const thumb = song.thumbnail || song.thumbnailUrl || '';
+      const artistText = formatArtists(song.artists || song.artist);
       bridgeResults.innerHTML = `
         <div class="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-400/25 flex items-center gap-3">
-          ${song.thumbnail ? `<img src="${escapeHtml(song.thumbnail)}" class="w-12 h-12 rounded-xl object-cover">` : ''}
+          ${thumb ? `<img src="${escapeHtml(thumb)}" class="w-12 h-12 rounded-xl object-cover">` : ''}
           <div class="min-w-0 flex-1">
             <div class="text-[10px] font-mono uppercase text-emerald-300">Now Playing di Metrolist</div>
             <div class="text-sm font-bold text-white truncate">${escapeHtml(song.title || '-')}</div>
-            <div class="text-xs text-white/65 truncate">${escapeHtml((song.artists || []).map(a => a.name || a).join(', ') || '')}</div>
+            <div class="text-xs text-white/65 truncate">${escapeHtml(artistText)}</div>
           </div>
         </div>
       `;
@@ -1287,7 +1229,8 @@
       if (!query) return;
       bridgeResults.innerHTML = '<p class="p-3 text-white/60 animate-pulse">Mencari di YouTube Music via Metrolist...</p>';
       try {
-        const songs = await callMetrolist('search_songs', { query, limit: 10 });
+        const raw = await callMetrolist('search_songs', { query, limit: 10 });
+        const songs = Array.isArray(raw) ? raw : (raw && (raw.songs || raw.results || raw.items) || []);
         setBridgeStatus(true, 'Terhubung');
         if (!Array.isArray(songs) || !songs.length) {
           bridgeResults.innerHTML = '<p class="p-3 text-white/50">Tidak ada hasil.</p>';
@@ -1295,12 +1238,12 @@
         }
         bridgeResults.innerHTML = songs.map(s => `
           <div class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
-            ${s.thumbnail ? `<img src="${escapeHtml(s.thumbnail)}" class="w-10 h-10 rounded-lg object-cover">` : ''}
+            ${(s.thumbnail || s.thumbnailUrl) ? `<img src="${escapeHtml(s.thumbnail || s.thumbnailUrl)}" class="w-10 h-10 rounded-lg object-cover">` : ''}
             <div class="flex-1 min-w-0">
               <div class="text-xs font-bold text-white truncate">${escapeHtml(s.title)}</div>
-              <div class="text-[11px] text-white/55 truncate">${escapeHtml((s.artists || []).map(a => a.name || a).join(', '))}</div>
+              <div class="text-[11px] text-white/55 truncate">${escapeHtml(formatArtists(s.artists || s.artist))}</div>
             </div>
-            <button data-metro-play="${escapeHtml(s.id || s.video_id || '')}" class="px-3 py-1.5 rounded-full text-[11px] font-semibold metro-btn-primary text-white">Putar</button>
+            <button data-metro-play="${escapeHtml(s.id || s.video_id || s.videoId || '')}" class="px-3 py-1.5 rounded-full text-[11px] font-semibold metro-btn-primary text-white">Putar</button>
           </div>
         `).join('');
         bridgeResults.querySelectorAll('[data-metro-play]').forEach(btn => {
@@ -1320,7 +1263,8 @@
 
     document.getElementById('metro-playlists-btn').addEventListener('click', async () => {
       try {
-        const pls = await callMetrolist('list_playlists');
+        const raw = await callMetrolist('list_playlists');
+        const pls = Array.isArray(raw) ? raw : (raw && (raw.playlists || raw.items) || []);
         setBridgeStatus(true, 'Terhubung');
         if (!Array.isArray(pls) || !pls.length) {
           bridgeResults.innerHTML = '<p class="p-3 text-white/50">Library playlist Metrolist kosong.</p>';
@@ -1329,7 +1273,7 @@
         bridgeResults.innerHTML = pls.map(p => `
           <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10">
             <div class="min-w-0">
-              <div class="text-xs font-bold text-white truncate">${escapeHtml(p.name)}</div>
+              <div class="text-xs font-bold text-white truncate">${escapeHtml(p.name || p.title || '-')}</div>
               <div class="text-[11px] text-white/55">${p.songCount ?? p.song_count ?? 0} lagu</div>
             </div>
             <button data-metro-pl="${escapeHtml(p.id)}" class="px-3 py-1.5 rounded-full text-[11px] font-semibold metro-btn-primary text-white">Putar Playlist</button>
@@ -1369,7 +1313,6 @@
       });
     });
 
-    // Init
     loadTrack(0, false);
   </script>
 </body>
